@@ -1,0 +1,663 @@
+Suppliers Dashboard (width: fixed 1280;
+height: fixed 1024;
+angle: 0 deg;
+opacity: 1;
+padding-top: 64px;) 
+|
+-------	Main (width: fill 1280;
+	height: fill 960;
+	angle: 0 deg;
+	opacity: 1;) 
+	|
+	----Header width: fill 1280;
+	|	height: hug 120;
+	|	justify-content: space-between;
+	|	angle: 0 deg;
+	|	opacity: 1;
+	|	padding: 32px;
+	|	|
+	|	----Container width: hug 91.9800033569336;
+	|	|	height: hug 56;
+	|	|	angle: 0 deg;
+	|	|	opacity: 1;
+	|	|	|
+	|	|	----Heading 2 width: fill 91.9800033569336;
+	|	|	|	height: hug 32;
+	|	|	|	angle: 0 deg;
+	|	|	|	opacity: 1;
+	|	|	|	|
+	|	|	|	--- Text width: 91.9800033569336;
+	|	|	|		height: 32;
+	|	|	|		angle: 0 deg;
+	|	|	|		opacity: 1;
+	|	|	|		font-family: Liberation Serif;
+	|	|	|		font-weight: 700;
+	|	|	|		font-style: Bold;
+	|	|	|		font-size: 24px;
+	|	|	|		leading-trim: NONE;
+	|	|	|		line-height: 32px;
+	|	|	|		letter-spacing: -0.6px;
+	|	|	|		vertical-align: middle;
+	|	|	|
+	|	|	-------Margin width: fill 91.9800033569336;
+	|	|		height: hug 24;
+	|	|		angle: 0 deg;
+	|	|		opacity: 1;
+	|	|		padding-top: 4px;
+	|	|		|
+	|	|		-------	Container width: Fill 91.9800033569336;
+	|	|			height: Hug 20;
+	|	|			angle: 0 deg;
+	|	|			opacity: 1;
+	|	|			|
+	|	|			------Text width: 91.9800033569336;
+	|	|				height: 20;
+	|	|				angle: 0 deg;
+	|	|				opacity: 1;
+	|	|				Content : Manage timber suppliers and material sourcing.
+	|	|				font-family: Liberation Serif;
+	|	|				font-weight: 400;
+	|	|				font-style: Regular;
+	|	|				font-size: 14px;
+	|	|				leading-trim: NONE;
+	|	|				line-height: 20px;
+	|	|				letter-spacing: 0px;
+	|	|				vertical-align: middle;
+    |    |
+    |    ---Button width: Hug 132.2166748046875;
+    |        height: Hug 40;
+    |        gap: 8px;
+    |        angle: 0 deg;
+    |        opacity: 1;
+    |        border-radius: 8px;
+    |        padding-top: 10px;
+    |        padding-right: 16px;
+    |        padding-bottom: 10px;
+    |        padding-left: 16px;
+    |        background: #3F7A5C;
+    |        box-shadow: 0px 1px 2px 0px #0000000D;
+    |        |
+    |        ---Container width: Hug 11.666666984558105;
+    |        |    height: Hug 11.666666984558105;
+    |        |    angle: 0 deg;
+    |        |    opacity: 1;
+    |        |    |
+    |        |    ---Icon Tambah width: 11.666666984558105;
+    |        |        height: 11.666666984558105;
+    |        |        angle: 0 deg;
+    |        |        opacity: 1;
+    |        |        background: #FFFFFF;
+    |        |
+    |        ---Container width: hug 80.55000305175781;
+    |            height: hug 20;
+    |            angle: 0 deg;
+    |            opacity: 1;
+    |            |
+    |            ---Text width: 80.55000305175781;
+    |                height: 20;
+    |                angle: 0 deg;
+    |                opacity: 1;
+    |                Content : Add Suppliers
+    |                font-family: Liberation Serif;
+    |                font-weight: 600;
+    |                font-style: Bold;
+    |                font-size: 14px;
+    |                leading-trim: NONE;
+    |                line-height: 20px;
+    |                letter-spacing: 0px;
+    |                text-align: center;
+    |                vertical-align: middle;
+    |                background: #FFFFFF;
+    |
+    ---Container width: fill 1280;
+        height: fill 840;
+        gap: 24px;
+        angle: 0 deg;
+        opacity: 1;
+        padding-right: 32px;
+        padding-bottom: 32px;
+        padding-left: 32px;
+        |
+        ---Container wwidth: fill 1216;
+        |    height: hug 40;
+        |    justify-content: space-between;
+        |    angle: 0 deg;
+        |    opacity: 1;
+        |    |
+        |    ---Container width: fill 320;
+        |    |    height: hug 40;
+        |    |    max-width: 320px;
+        |    |    angle: 0 deg;
+        |    |    opacity: 1;
+        |    |    |
+        |    |    ---Input width: fill 320;
+        |    |    |    height: hug 40;
+        |    |    |    angle: 0 deg;
+        |    |    |    opacity: 1;
+        |    |    |    border-radius: 8px;
+        |    |    |    padding-top: 12px;
+        |    |    |    padding-right: 12px;
+        |    |    |    padding-bottom: 12px;
+        |    |    |    padding-left: 40px;
+        |    |    |    background: #FFFFFF;
+        |    |    |    box-shadow: 0px 1px 2px 0px #0000000D;
+        |    |    |    box-shadow: 0px 0px 0px 1px #D1D5DB;
+        |    |    |    |
+        |    |    |    ---Container width: fill 268;
+        |    |    |        height: hug 16;
+        |    |    |        angle: 0 deg;
+        |    |    |        opacity: 1;
+        |    |    |        padding-bottom: 1px;
+        |    |    |        |
+        |    |    |        ---Text width: 268;
+        |    |    |            height: 15;
+        |    |    |            angle: 0 deg;
+        |    |    |            opacity: 1;
+        |    |    |            Content : Search suppliers by name...
+        |    |    |            font-family: Liberation Serif;
+        |    |    |            font-weight: 400;
+        |    |    |            font-style: Regular;
+        |    |    |            font-size: 14px;
+        |    |    |            leading-trim: NONE;
+        |    |    |            line-height: 100%;
+        |    |    |            letter-spacing: 0px;
+        |    |    |            vertical-align: middle;
+        |    |    |            background: #9CA3AF;
+        |    |    |
+        |    |    ---Container width: hug 27;
+        |    |        height: fixed 40;
+        |    |        angle: 0 deg;
+        |    |        opacity: 1;
+        |    |        padding-left: 12px;
+        |    |        |
+        |    |        ---Container width: hug 15;
+        |    |            height: hug 15;
+        |    |            angle: 0 deg;
+        |    |            opacity: 1;
+        |    |            |
+        |    |            --- Icon Search width: 15;
+        |    |                height: 15;
+        |    |                angle: 0 deg;
+        |    |                opacity: 1;
+        |    |                background: #9CA3AF;
+        |    |
+        |    --- Container width: hug 169.9499969482422;
+        |        height: hug 38;
+        |        gap: 8px;
+        |        angle: 0 deg;
+        |        opacity: 1;
+        |        |
+        |        --- Button width: hug 77.83999633789062;
+        |         |   height: hug 38;
+        |         |   gap: 8px;
+        |         |   angle: 0 deg;
+        |         |   opacity: 1;
+        |         |   border-radius: 8px;
+        |         |   padding-top: 8px;
+        |         |   padding-right: 12px;
+        |         |   padding-bottom: 8px;
+        |         |   padding-left: 12px;
+        |         |   border-width: 1px;
+        |         |    |
+        |         |    --- Container width: hug 13.5;
+        |         |    |  height: hug 9;
+        |         |    |  angle: 0 deg;
+        |         |    |  opacity: 1;
+        |         |    |    |
+        |         |    |    ---Icon Filter width: 13.5;
+        |         |    |      height: 9;
+        |         |    |      angle: 0 deg;
+        |         |    |      opacity: 1;
+        |         |    |      background: #4B5563;
+        |         |    |
+        |         |    ---Container width: hug 30.34000015258789;
+        |         |       height: hug 20;
+        |         |       angle: 0 deg;
+        |         |       opacity: 1;
+        |         |        |
+        |         |        ---Text width: 30.34000015258789;
+        |         |           height: 20;
+        |         |           angle: 0 deg;
+        |         |           opacity: 1;
+        |         |           Content : Filter 
+        |         |           font-family: Liberation Serif;
+        |         |           font-weight: 500;
+        |         |           font-style: Regular;
+        |         |           font-size: 14px;
+        |         |           leading-trim: NONE;
+        |         |           line-height: 20px;
+        |         |           letter-spacing: 0px;
+        |         |           text-align: center;
+        |         |           vertical-align: middle;
+        |         |           background: #4B5563;
+        |         |
+        |         ---Button width: hug 84.11000061035156;
+        |            height: hug 38;
+        |            gap: 8px;
+        |            angle: 0 deg;
+        |            opacity: 1;
+        |            border-radius: 8px;
+        |            padding-top: 8px;
+        |            padding-right: 12px;
+        |            padding-bottom: 8px;
+        |            padding-left: 12px;
+        |            border-width: 1px;
+        |            background: #FFFFFF;
+        |            border: 1px solid #D1D5DB
+        |            box-shadow: 0px 1px 2px 0px #0000000D;
+        |             |
+        |             ---Container width: hug 12;
+        |             |   height: hug 12;
+        |             |   angle: 0 deg;
+        |             |   opacity: 1;
+        |             |    |
+        |             |    ---Icon Export width: 12;
+        |             |       height: 12;
+        |             |       angle: 0 deg;
+        |             |       opacity: 1;
+        |             |       background: #4B5563;
+        |             |
+        |             ---Container width: hug 38.11000061035156;
+        |                height: hug 20;
+        |                angle: 0 deg;
+        |                opacity: 1;
+        |                 |
+        |                 ---Text width: 38.11000061035156;
+        |                    height: 20;
+        |                    angle: 0 deg;
+        |                    opacity: 1;
+        |                    Content : Export 
+        |                    font-family: Liberation Serif;
+        |                    font-weight: 500;
+        |                    font-style: Regular;
+        |                    font-size: 14px;
+        |                    leading-trim: NONE;
+        |                    line-height: 20px;
+        |                    letter-spacing: 0px;
+        |                    text-align: center;
+        |                    vertical-align: middle;
+        |                    background: #4B5563;
+        |
+        |
+        ---Background+Border+Shadow width: fill 1216;
+            height: hug 475.5;
+            angle: 0 deg;
+            opacity: 1;
+            border-radius: 8px;
+            border-width: 1px;
+            background: #FFFFFF;
+            border: 1px solid #D1D5DB
+            box-shadow: 0px 1px 2px 0px #0000000D;
+            |
+            ---Container width: fixed 1214;
+            |    height: hug 412.5;
+            |    angle: 0 deg;
+            |    opacity: 1;
+            |    |
+            |    ---Table width: hug 1214;
+            |        height: hug 412.5;
+            |        min-width: 1214px;
+            |        angle: 0 deg;
+            |        opacity: 1;
+            |        |
+            |        --- Header width: fill 1214;
+            |        |    height: hug 48;
+            |        |    angle: 0 deg;
+            |        |    opacity: 1;
+            |        |    background: #F9FAFB;
+            |        |    |
+            |        |    --- Row width: fill 1214;
+            |        |        height: hug 48;
+            |        |        angle: 0 deg;
+            |        |        opacity: 1;
+            |        |        |
+            |        |        ---Cell width: Fixed 424.8900146484375;
+            |        |        |    height: hug 48;
+            |        |        |    angle: 0 deg;
+            |        |        |    opacity: 1;
+            |        |        |    padding-top: 16px;
+            |        |        |    padding-right: 24px;
+            |        |        |    padding-bottom: 16px;
+            |        |        |    padding-left: 24px;
+            |        |        |    |
+            |        |        |    ---Text width: 39.060001373291016;
+            |        |        |        height: 16;
+            |        |        |        angle: 0 deg;
+            |        |        |        opacity: 1;
+            |        |        |        Content : Name
+            |        |        |        font-family: Liberation Serif;
+            |        |        |        font-weight: 700;
+            |        |        |        font-style: Bold;
+            |        |        |        font-size: 12px;
+            |        |        |        leading-trim: NONE;
+            |        |        |        line-height: 16px;
+            |        |        |        letter-spacing: 0.6px;
+            |        |        |        vertical-align: middle;
+            |        |        |        text-transform: uppercase;
+            |        |        |        background: #4B5563;
+            |        |        |
+            |        |        ---Cell width: fixed 242.8000030517578;
+            |        |        |    height: hug 48;
+            |        |        |    angle: 0 deg;
+            |        |        |    opacity: 1;
+            |        |        |    padding-top: 16px;
+            |        |        |    padding-right: 24px;
+            |        |        |    padding-bottom: 16px;
+            |        |        |    padding-left: 24px;
+            |        |        |    |
+            |        |        |    ---Text width: 81.91000366210938;
+            |        |        |        height: 16;
+            |        |        |        angle: 0 deg;
+            |        |        |        opacity: 1;
+            |        |        |        font-family: Liberation Serif;
+            |        |        |        font-weight: 700;
+            |        |        |        font-style: Bold;
+            |        |        |        font-size: 12px;
+            |        |        |        leading-trim: NONE;
+            |        |        |        line-height: 16px;
+            |        |        |        letter-spacing: 0.6px;
+            |        |        |        vertical-align: middle;
+            |        |        |        text-transform: uppercase;
+            |        |        |        background: #4B5563;
+            |        |        |        Content : Total Layups
+            |        |        |
+            |        |        ---Cell width: fixed 303.5;
+            |        |        |    height: hug 48;
+            |        |        |    angle: 0 deg;
+            |        |        |    opacity: 1;
+            |        |        |    padding-top: 16px;
+            |        |        |    padding-right: 24px;
+            |        |        |    padding-bottom: 16px;
+            |        |        |    padding-left: 24px;
+            |        |        |    |
+            |        |        |    ---Text width: 81.91000366210938;
+            |        |        |        height: 16;
+            |        |        |        angle: 0 deg;
+            |        |        |        opacity: 1;
+            |        |        |        font-family: Liberation Serif;
+            |        |        |        font-weight: 700;
+            |        |        |        font-style: Bold;
+            |        |        |        font-size: 12px;
+            |        |        |        leading-trim: NONE;
+            |        |        |        line-height: 16px;
+            |        |        |        letter-spacing: 0.6px;
+            |        |        |        vertical-align: middle;
+            |        |        |        text-transform: uppercase;
+            |        |        |        background: #4B5563;
+            |        |        |        Content : Created At
+            |        |        |
+            |        |        ---Cell width: fixed 242.80999755859375;
+            |        |            height: hug 48;
+            |        |            angle: 0 deg;
+            |        |            opacity: 1;
+            |        |            padding-top: 16px;
+            |        |            padding-right: 24px;
+            |        |            padding-bottom: 16px;
+            |        |            padding-left: 24px;|
+            |        |            |
+            |        |            ---Text Text width: 81.91000366210938;
+            |        |                height: 16;
+            |        |                angle: 0 deg;
+            |        |                opacity: 1;
+            |        |                font-family: Liberation Serif;
+            |        |                font-weight: 700;
+            |        |                font-style: Bold;
+            |        |                font-size: 12px;
+            |        |                leading-trim: NONE;
+            |        |                line-height: 16px;
+            |        |                letter-spacing: 0.6px;
+            |        |                vertical-align: middle;
+            |        |                horizontal-align : Right;
+            |        |                text-transform: uppercase;
+            |        |                background: #4B5563;
+            |        |                Content : Action
+            |        |        
+            |        |
+            |        ---Body width: fill 1214;
+            |            height: hug 365.5;
+            |            angle: 0 deg;
+            |            opacity: 1;
+            |            border-top-width: 1px;
+            |            |
+            |            ---Row width: fill 1214;
+            |                height: hug 73;
+            |                gap: 48px;
+            |                angle: 0 deg;
+            |                opacity: 1;
+            |                padding-top: 16.5px;
+            |                padding-bottom: 16.5px;
+            |                |
+            |                ---Data width: fixed 376.8900146484375;
+            |                |    height: hug 40;
+            |                |    angle: 0 deg;
+            |                |    opacity: 1;
+            |                |    |
+            |                |    ---Background+Border width: fixed 40;
+            |                |    |    height: fixed 40;
+            |                |    |    angle: 0 deg;
+            |                |    |    opacity: 1;
+            |                |    |    border-radius: 9999px;
+            |                |    |    padding-top: 8.5px;
+            |                |    |    padding-bottom: 9.5px;
+            |                |    |    border-width: 1px;
+            |                |    |    background: (random dan sesuaikan dengan text nya);
+            |                |    |    border: 1px solid (random dan sesuaikan dengan text nya)
+            |                |    |    |
+            |                |    |    ---Text width: 19.450000762939453;
+            |                |    |        height: 20;
+            |                |    |        angle: 0 deg;
+            |                |    |        opacity: 1;
+            |                |    |        Content : Inisial Nama Suppliers
+            |                |    |        font-family: Liberation Serif;
+            |                |    |        font-weight: 700;
+            |                |    |        font-style: Bold;
+            |                |    |        font-size: 14px;
+            |                |    |        leading-trim: NONE;
+            |                |    |        line-height: 20px;
+            |                |    |        letter-spacing: 0px;
+            |                |    |        text-align: center;
+            |                |    |        vertical-align: middle;
+            |                |    |        background: random dan tiap suppliers beda;
+            |                |    |
+            |                |    ---Margin width: hug 129.1699981689453;
+            |                |        height: hug 36;
+            |                |        angle: 0 deg;
+            |                |        opacity: 1;
+            |                |        padding-left: 16px;
+            |                |        |
+            |                |        ---Container width: hug 113.16999816894531;
+            |                |            height: hug 36;
+            |                |            angle: 0 deg;
+            |                |            opacity: 1;
+            |                |            |
+            |                |            ---Container width: fill 113.16999816894531;
+            |                |            |    height: hug 20;
+            |                |            |    angle: 0 deg;
+            |                |            |    opacity: 1;
+            |                |            |    |
+            |                |            |    ---Text width: 113.16999816894531;
+            |                |            |        height: 20;
+            |                |            |        angle: 0 deg;
+            |                |            |        opacity: 1;
+            |                |            |        Content : Nama Suppliers 
+            |                |            |        font-family: Liberation Serif;
+            |                |            |        font-weight: 600;
+            |                |            |        font-style: Bold;
+            |                |            |        font-size: 14px;
+            |                |            |        leading-trim: NONE;
+            |                |            |        line-height: 20px;
+            |                |            |        letter-spacing: 0px;
+            |                |            |        vertical-align: middle;
+            |                |            |        background: #262B2F;
+            |                |            |
+            |                |            ---Container width: fill 113.16999816894531;
+            |                |                height: hug 16;
+            |                |                angle: 0 deg;
+            |                |                opacity: 1;
+            |                |                |
+            |                |                ---Text width: 91.0199966430664;
+            |                |                    height: 16;
+            |                |                    angle: 0 deg;
+            |                |                    opacity: 1;
+            |                |                    Content : ID SUPPLIER (ID: SUP-tahun dibuat-urutan)
+            |                |                    font-family: Liberation Serif;
+            |                |                    font-weight: 400;
+            |                |                    font-style: Regular;
+            |                |                    font-size: 12px;
+            |                |                    leading-trim: NONE;
+            |                |                    line-height: 16px;
+            |                |                    letter-spacing: 0px;
+            |                |                    vertical-align: middle;
+            |                |                    background: #4B5563;
+            |                |
+            |                ---Data width: fixed 194.8000030517578;
+            |                |    height: hug 9.26953125;
+            |                |    angle: 0 deg;
+            |                |    opacity: 1;
+            |                |    |
+            |                |    ---Text width: 13.166015625;
+            |                |        height: 9.26953125;
+            |                |        angle: 0 deg;
+            |                |        opacity: 1;
+            |                |        background: #4B5563;
+            |                |        content : total layups
+            |                |
+            |                ---Data width: fixed 255.5;
+            |                |    height: hug 20;
+            |                |    angle: 0 deg;
+            |                |    opacity: 1;
+            |                |    |
+            |                |    ---Text width: 72.72000122070312;
+            |                |        height: 20;
+            |                |        angle: 0 deg;
+            |                |        opacity: 1;
+            |                |        content : dibuat pada (bulan tanggal, tahun)
+            |                |        font-family: Liberation Serif;
+            |                |        font-weight: 400;
+            |                |        font-style: Regular;
+            |                |        font-size: 14px;
+            |                |        leading-trim: NONE;
+            |                |        line-height: 20px;
+            |                |        letter-spacing: 0px;
+            |                |        vertical-align: middle;
+            |                |        background: #4B5563;
+            |                |
+            |                ---Data width: Fixed 194.80999755859375;
+            |                    height: hug 23;
+            |                    gap: 8px;
+            |                    angle: 0 deg;
+            |                    opacity: 0;
+            |                    |
+            |                    ---Button width: hug 23;
+            |                    |    height: hug 23;
+            |                    |    angle: 0 deg;
+            |                    |    opacity: 1;
+            |                    |    border-radius: 4px;
+            |                    |    padding: 4px;
+            |                    |    |
+            |                    |    ---Container width: hug 15;
+            |                    |        height: hug 15;
+            |                    |        angle: 0 deg;
+            |                    |        opacity: 1;
+            |                    |        |
+            |                    |        ---Icon edit width: 15;
+            |                    |            height: 15;
+            |                    |            angle: 0 deg;
+            |                    |            opacity: 1;
+            |                    |            background: #9CA3AF;
+            |                    |
+            |                    ---Button width: hug 23;
+            |                        height: hug 23;
+            |                        angle: 0 deg;
+            |                        opacity: 1;
+            |                        border-radius: 4px;
+            |                        padding: 4px;
+            |                        |
+            |                        ---Container width: hug 15;
+            |                            height: hug 15;
+            |                            angle: 0 deg;
+            |                            opacity: 1;
+            |                            |
+            |                            ---Icon hapus width: 15;
+            |                                height: 15;
+            |                                angle: 0 deg;
+            |                                opacity: 1;
+            |                                background: #9CA3AF;
+            |
+            ---Background+HorizontalBorder width: fixed 1214;
+                height: hug 61;
+                justify-content: space-between;
+                angle: 0 deg;
+                opacity: 1;
+                border-top-width: 1px;
+                padding-top: 16px;
+                padding-right: 24px;
+                padding-bottom: 16px;
+                padding-left: 24px;
+                background: #FFFFFF;
+                border-top: 1px solid #F3F4F6
+                |
+                ---Containerwidth: hug 157.9199981689453;
+                |    height: hug 20;
+                |    angle: 0 deg;
+                |    opacity: 1;
+                |    |
+                |    ---Text width: 157.9199981689453;
+                |        height: 20;
+                |        angle: 0 deg;
+                |        opacity: 1;
+                |        Content Showing 1 to 5 of 42 results
+                |        font-family: Liberation Serif;
+                |        font-weight: 400;
+                |        font-style: Regular;
+                |        font-size: 14px;
+                |        leading-trim: NONE;
+                |        line-height: 100%;
+                |        letter-spacing: 0px;
+                |        vertical-align: middle;
+                |
+                ---Container width: hug 56.33333206176758;
+                    height: hug 28;
+                    gap: 8px;
+                    angle: 0 deg;
+                    opacity: 1;
+                    |
+                    ---Button width: hug 24.16666603088379;
+                    |    height: hug 28;
+                    |    angle: 0 deg;
+                    |    opacity: 1;
+                    |    border-radius: 8px;
+                    |    padding: 8px;
+                    |    border-width: 1px;
+                    |    border: 1px solid #D1D5DB
+                    |    |
+                    |    ---Container width: hug 6.166666507720947;
+                    |        height: hug 10;
+                    |        angle: 0 deg;
+                    |        opacity: 1;
+                    |        |
+                    |        ---Icon (previous) width: 6.166666507720947;
+                    |            height: 10;
+                    |            angle: 0 deg;
+                    |            opacity: 1;
+                    |            background: #4B5563;
+                    |
+                    ---Button width: hug 24.16666603088379;
+                        height: hug 28;
+                        angle: 0 deg;
+                        opacity: 1;
+                        border-radius: 8px;
+                        padding: 8px;
+                        border-width: 1px;
+                        border: 1px solid #D1D5DB
+                        |
+                        ---Container width: hug 6.166666507720947;
+                            height: hug 10;
+                            angle: 0 deg;
+                            opacity: 1;
+                            |
+                            ---Icon (next) width: 6.166666507720947;
+                                height: 10;
+                                angle: 0 deg;
+                                opacity: 1;
+                                background: #4B5563;
